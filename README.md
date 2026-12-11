@@ -6,7 +6,6 @@ LifePrint 2.0 is an AI-powered personal health monitoring prototype that explore
 
 ## Table of Contents
 
-- [Team and Institution](#team-and-institution)
 - [Project Overview](#project-overview)
 - [Problem Statement](#problem-statement)
 - [Healthcare Use Case](#healthcare-use-case)
@@ -26,16 +25,6 @@ LifePrint 2.0 is an AI-powered personal health monitoring prototype that explore
 - [Future Scope](#future-scope)
 - [Open-Source License](#open-source-license)
 - [Project Links](#project-links)
-
-## Team and Institution
-
-| Detail | Information |
-|---|---|
-| Team Name | CodeDense |
-| Team Members | Suchet Mahamuni, Kritika Parashar |
-| Institution | Vishwakarma Institute of Technology, Pune |
-| Department | Computer Science |
-| Contact Email | suchet.mahamuni24@vit.edu |
 
 ## Project Overview
 
