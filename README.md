@@ -15,15 +15,11 @@ LifePrint 2.0 is an AI-powered personal health monitoring prototype that explore
 - [AI/ML Model Details](#aiml-model-details)
 - [Adaptive Digital Twin](#adaptive-digital-twin)
 - [System Architecture](#system-architecture)
-- [Prototype Demonstration](#prototype-demonstration)
-- [Architecture Diagram](#architecture-diagram)
-- [Project Presentation](#project-presentation)
 - [Installation and Setup](#installation-and-setup)
 - [Testing](#testing)
 - [Current Outcomes](#current-outcomes)
 - [Limitations](#limitations)
 - [Future Scope](#future-scope)
-- [Open-Source License](#open-source-license)
 - [Project Links](#project-links)
 
 ## Project Overview
@@ -204,18 +200,6 @@ LifePrint follows a frontend–backend architecture.
 8. **Profile persistence:** A local JSON-based store retains prototype user configuration.
 9. **Results visualization:** API responses are displayed in the frontend dashboard and related visual interfaces.
 
-## Prototype Demonstration
-
-**Demonstration Video (20+ minutes):** [Link](https://drive.google.com/file/d/1kQtuHBW9kCBv-0wB--bkDs4Sdxd3Q7nC/view?usp=sharing)
-
-## Architecture Diagram
-
-[**View LifePrint 2.0 Architecture Diagram (PDF/PPT)**](https://drive.google.com/file/d/1yhT5a9c93pQe21h9ep-xG_rGM41Au8_I/view?usp=sharing)
-
-## Project Presentation
-
-[**View LifePrint 2.0 Presentation (Google Slides)**](https://docs.google.com/presentation/d/13bgLzF6DdfERaVwN8Yw9j9-MP5S1ixoE/edit?usp=sharing&ouid=114865145327612651503&rtpof=true&sd=true)
-
 ## Installation and Setup
 
 ### Prerequisites
@@ -332,15 +316,6 @@ Potential future development includes:
 
 These items are future possibilities, not claims of completed functionality.
 
-## Open-Source License
-
-LifePrint 2.0 is licensed under the [MIT License](LICENSE).
-
-Copyright (c) 2026 CodeDense
-
-The MIT License permits use, modification, distribution, sublicensing, and sale of the software, subject to its terms, including preservation of the copyright and license notices.
-
-Third-party dependencies, datasets, and assets remain subject to their own licenses and terms.
 
 ## Project Links
 
@@ -349,11 +324,3 @@ Third-party dependencies, datasets, and assets remain subject to their own licen
 | GitHub Repository | [LifePrint 2.0](https://github.com/Anon-codee/LifePrint-2.0) |
 | Frontend Demo | [Open LifePrint](https://lifeprint1.onrender.com/) |
 | Backend API | [Open Backend](https://lifeprint1.onrender.com) |
-| Architecture Diagram | [View Architecture](https://drive.google.com/file/d/1yhT5a9c93pQe21h9ep-xG_rGM41Au8_I/view?usp=sharing) |
-| Project Presentation | [View Presentation](https://docs.google.com/presentation/d/13bgLzF6DdfERaVwN8Yw9j9-MP5S1ixoE/edit?usp=sharing&ouid=114865145327612651503&rtpof=true&sd=true) |
-| Demonstration Video | [Video link](https://drive.google.com/file/d/1kQtuHBW9kCBv-0wB--bkDs4Sdxd3Q7nC/view?usp=sharing)) |
-| License | [MIT License](LICENSE) |
-
-## Disclaimer
-
-LifePrint 2.0 is an educational and research prototype for demonstrating personalized health-data analysis and digital twin concepts. It is not intended to diagnose, treat, cure, or prevent any disease. Its outputs must not be used to make medical decisions. Clinical use would require appropriate validation, security safeguards, privacy protections, and applicable regulatory review.
